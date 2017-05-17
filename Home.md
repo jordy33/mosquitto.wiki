@@ -17,9 +17,12 @@ Follow the prompts to set the new user's information. It is fine to accept the d
     Home Phone []:
     Other []:
 Is the information correct? [Y/n]
-
 ```
 
 3. Use the usermod command to add the user to the sudo group.
 
 `usermod -aG sudo username`
+
+4. Login using the new account and issue the following command:
+
+`sudo apt-get install mosquitto mosquitto-clients`
