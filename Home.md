@@ -26,3 +26,18 @@ Is the information correct? [Y/n]
 4. Login using the new account and issue the following command:
 
 `sudo apt-get install mosquitto mosquitto-clients`
+
+5. Enable Firewall
+`sudo ufw allow 1883`
+
+6. Issue new password:
+`sudo mosquitto_passwd -c /etc/mosquitto/passwd kobler`
+
+7. open new configuration for mosquitto
+`sudo nano /etc/mosquitto/conf.d/default.conf`
+
+8. Paste the following:
+```
+allow_anonymous false
+password_file /etc/mosquitto/passwd
+```
