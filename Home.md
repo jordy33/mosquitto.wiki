@@ -31,7 +31,7 @@ Is the information correct? [Y/n]
 `sudo ufw allow 1883`
 
 6. Issue new password:  
-`sudo mosquitto_passwd -c /etc/mosquitto/passwd kobler`
+`sudo mosquitto_passwd -c /etc/mosquitto/passwd sammy`
 
 7. open new configuration for mosquitto  
 `sudo nano /etc/mosquitto/conf.d/default.conf`
