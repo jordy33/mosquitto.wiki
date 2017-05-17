@@ -15,7 +15,7 @@ Follow the prompts to set the new user's information. It is fine to accept the d
     Work Phone []:
     Home Phone []:
     Other []:
-Is the information correct? [Y/n]```
+Is the information correct? [Y/n] ``
 
 3. Use the usermod command to add the user to the sudo group.
 
