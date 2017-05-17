@@ -27,7 +27,7 @@ Is the information correct? [Y/n]
 
 `sudo apt-get install mosquitto mosquitto-clients`
 
-5. Enable Firewall . 
+5. Enable Firewall  
 `sudo ufw allow 1883`
 
 6. Issue new password:  
@@ -41,5 +41,5 @@ Is the information correct? [Y/n]
 allow_anonymous false
 password_file /etc/mosquitto/passwd
 ```
-0. Restart mosquitto
+9. Restart mosquitto  
 `sudo systemctl restart mosquitto`
