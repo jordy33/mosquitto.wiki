@@ -43,3 +43,17 @@ password_file /etc/mosquitto/passwd
 ```
 9. Restart mosquitto  
 `sudo systemctl restart mosquitto`
+10. Subscribe and publish.  
+```
+mosquitto_sub -h localhost -t test -u "sammy" -P "password"
+mosquitto_pub -h localhost -t "test" -m "hello world" -u "sammy" -P "password"
+```
+11. Configuring over websockets.  
+
+`sudo nano /etc/mosquitto/conf.d/default.conf`
+Add the following lines:
+
+```
+listener 8080
+protocol websockets
+```
