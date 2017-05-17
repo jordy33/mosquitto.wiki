@@ -9,13 +9,16 @@ An Ubuntu 16.04 server with a non-root, sudo-enabled user and basic firewall set
 
 Follow the prompts to set the new user's information. It is fine to accept the defaults to leave all of this information blank.Changing the user information for username  
 
-```Enter the new value, or press ENTER for the default
+```
+   Enter the new value, or press ENTER for the default
     Full Name []:
     Room Number []:
     Work Phone []:
     Home Phone []:
     Other []:
-Is the information correct? [Y/n] ``
+Is the information correct? [Y/n]
+
+```
 
 3. Use the usermod command to add the user to the sudo group.
 
